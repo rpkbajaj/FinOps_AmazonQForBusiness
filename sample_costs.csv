@@ -1,0 +1,4 @@
+Service,Cost,Region
+EC2,450.00,us-east-1
+EBS,30.00,us-east-1
+Data Transfer,120.00,us-west-2

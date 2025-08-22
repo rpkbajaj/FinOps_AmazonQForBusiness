@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2025-08-22T12:34:31.300367",
+    "user_id": "r.kaur.bajaj@accenture.com",
+    "query": "What are my top 5 AWS services by cost this month?",
+    "response_time_seconds": 2.5,
+    "success": true,
+    "query_type": "cost_analysis"
+  },
+  {
+    "timestamp": "2025-08-22T12:34:31.301315",
+    "user_id": "r.kaur.bajaj@accenture.com",
+    "query": "Show me cost optimization opportunities",
+    "response_time_seconds": 2.5,
+    "success": true,
+    "query_type": "cost_analysis"
+  },
+  {
+    "timestamp": "2025-08-22T12:34:31.314293",
+    "user_id": "r.kaur.bajaj@accenture.com",
+    "query": "Generate a cost report for EC2 instances",
+    "response_time_seconds": 2.5,
+    "success": true,
+    "query_type": "cost_analysis"
+  },
+  {
+    "timestamp": "2025-08-22T12:34:31.338928",
+    "user_id": "r.kaur.bajaj@accenture.com",
+    "query": "What's my projected spend for next month?",
+    "response_time_seconds": 2.5,
+    "success": true,
+    "query_type": "cost_analysis"
+  },
+  {
+    "timestamp": "2025-08-22T12:34:31.359838",
+    "user_id": "r.kaur.bajaj@accenture.com",
+    "query": "Which resources are underutilized?",
+    "response_time_seconds": 2.5,
+    "success": true,
+    "query_type": "general"
+  }
+]

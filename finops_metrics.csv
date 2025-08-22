@@ -1,0 +1,6 @@
+timestamp,user_id,query,response_time_seconds,success,query_type
+2025-08-22T12:34:31.300367,r.kaur.bajaj@accenture.com,What are my top 5 AWS services by cost this month?,2.5,True,cost_analysis
+2025-08-22T12:34:31.301315,r.kaur.bajaj@accenture.com,Show me cost optimization opportunities,2.5,True,cost_analysis
+2025-08-22T12:34:31.314293,r.kaur.bajaj@accenture.com,Generate a cost report for EC2 instances,2.5,True,cost_analysis
+2025-08-22T12:34:31.338928,r.kaur.bajaj@accenture.com,What's my projected spend for next month?,2.5,True,cost_analysis
+2025-08-22T12:34:31.359838,r.kaur.bajaj@accenture.com,Which resources are underutilized?,2.5,True,general
